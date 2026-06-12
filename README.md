@@ -16,7 +16,7 @@
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/Mahi230504/Pathway.git
+   git clone https://github.com/theobviousJOKE/Pathway.git
    cd pathway
    ```
 
